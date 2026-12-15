@@ -13,3 +13,12 @@ img {
 
 IMG {display: block; margin-left: auto; margin-right: auto;
 }
+
+.cricket{  
+  position: absolute; 
+
+  bottom: 50px; 
+  left: 80%;
+  margin: auto;
+  
+}
