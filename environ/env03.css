@@ -22,3 +22,7 @@ IMG {display: block; margin-left: auto; margin-right: auto;
   margin: auto;
   
 }
+
+.border img { display: inline-block; background-color: rgb(21, 114, 114);
+}
+ .border img { display: block; max-width: 100%; }
